@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'can_not_delete_super_admin' => 'لا يمكن حذف الآدمن الرئيسي',
+    'send_verification_code_forbidden' => 'ليس لديك صلاحية للدخول إلى النظام ولا لاستعادة كلمة المرور الرجاء التواصل مع الإدارة لتغيير نوع عضويتك .',
+    'verification_code_sent_successfully' => 'تم إرسال كود التحقق بنجاح ',
+    'your_verification_code_is' => 'رمز التحقق الخاص بك هو : ',
+    'username_or_email_are_not_correct' => 'خطأ في اسم المستخدم أو البريد الالكتروني',
+    'username_is_not_correct' => 'خطأ في اسم المستخدم',
+    'wrong_password' => 'كلمة المرور المدخلة غير صحيحة',
+    'wrong_old_password' => 'كلمة المرور القديمة المدخلة غير صحيحية',
+    'password_updated_successfully' => 'تم إعادة تعين كلمة السر الخاصة بك بنجاح',
+    'invalid_verification_code' => 'كود التحقق غير صالح',
+    'more_errors' => ' و :number من الأخطاء',
+    'invalid_role' => 'الصلاحية غير صالحة',
+    'successfully_logged_out' => 'تم تسجيل الخروج بنجاح',
+    'maximum_images_count' => 'لا يمكن رفع أكثر من 4 صور في الملف الشخصي .',
+    'min_images_count' => 'يجب أن يكون لديك صورة واحدة على الأقل ',
+    'can_not_chat_this_user' => 'لا يمكن إرسال الرسالة لهذا المستخدم ',
+    'your_account_has_been_activated' => 'تم تفعيل الحساب بنجاح',
+    'you_have_already_activate_your_account'=>'حسابك مفعل سابقاً' ,
+    'now'=>'الآن',
+    'email_not_found'=>'الايميل غير موجود ' ,
+    'update_profile_notification'=>'إشعار تعديل البروفايل الخاص بك.',
+    'your_profile_has_been_updated'=>'تم تعديل بعض البيانات الخاصة بحسابك لدينا .',
+    'show'=>'عرض',
+];
